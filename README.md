@@ -1,9 +1,9 @@
 <!-- city:start -->
-<a href="https://ayushh.runs-on.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-clear-night.svg"><img src="assets/skyline-clear-day.svg" alt="Ayush Anand. Trading tools, web apps and automation. A pixel city drawn from 4,407 GitHub contributions in the last year." width="100%"></picture></a>
+<a href="https://ayushh.runs-on.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-snow-night.svg"><img src="assets/skyline-snow-day.svg" alt="Ayush Anand. Trading tools, web apps and automation. A pixel city drawn from 4,410 GitHub contributions in the last year." width="100%"></picture></a>
 <!-- city:end -->
 
 <!-- caption:start -->
-4,407 contributions in the last year. One building per week, one lit window per active day.
+4,410 contributions in the last year. One building per week, one lit window per active day.
 <!-- caption:end -->
 
 I'm a full-stack developer building trading and research tools for Indian markets. I founded [OpenInvestor](https://openinvestor.in) to make company and fund filings easier to use.
@@ -56,7 +56,7 @@ Pick some weather and press **Create** on the issue that opens. The skyline chan
 ## Guestbook
 
 <!-- guests:start -->
-No one has signed yet. You could be first.
+<a href="https://github.com/iayusshh"><img src="https://github.com/iayusshh.png?size=80" width="40" height="40" alt="@iayusshh"></a>
 <!-- guests:end -->
 
 <!-- sign:start -->
