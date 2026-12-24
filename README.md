@@ -1,18 +1,64 @@
-# 💫 About Me:
-🔭 I’m currently working on Sellar, a fast and scalable creator economy platform built with TypeScript that handles digital product sales, Telegram community access, and session bookings<br>🌱 I’m currently learning MERN Stack<br>💬 Ask me about Stocks and Technology.<br>⚡ Fun fact : I don’t use the internet to scroll, I use it to build income streams.<br>
+<!-- city:start -->
+<a href="https://ayushh.runs-on.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-clear-night.svg"><img src="assets/skyline-clear-day.svg" alt="Ayush Anand. Trading tools, web apps and automation. A pixel city drawn from 4,406 GitHub contributions in the last year." width="100%"></picture></a>
+<!-- city:end -->
 
+<!-- caption:start -->
+4,406 contributions in the last year. One building per week, one lit window per active day.
+<!-- caption:end -->
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ayush-anand-122b67326) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayush.doingwork@gmail.com) 
+I'm a full-stack developer building trading and research tools for Indian markets. I founded [OpenInvestor](https://openinvestor.in) to make company and fund filings easier to use.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Homebridge](https://img.shields.io/badge/homebridge-%23491F59.svg?style=for-the-badge&logo=homebridge&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=iayusshh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=iayusshh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=iayusshh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Based in Patna, India. Studying computer science at Manipal University Jaipur, class of 2027.
 
----
-[![](https://visitcount.itsvg.in/api?id=iayusshh&icon=0&color=0)](https://visitcount.itsvg.in)
+**Open to opportunities:** [Portfolio](https://ayushh.runs-on.dev) · [LinkedIn](https://www.linkedin.com/in/ayush-anand27) · [Email](mailto:ayush.doingwork@gmail.com)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I'm building
+
+<a href="https://flowgamma.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flowgamma-night.svg"><img src="assets/flowgamma-day.svg" alt="The FlowGamma building, with a price line running across its facade" width="380" align="right"></picture></a>
+
+### [FlowGamma](https://flowgamma.in)
+
+Options flow for Indian markets, in plain terms. It shows where dealer gamma sits across NSE, BSE and MCX, then scores every signal afterwards so you can see how often it was right.
+
+Python, FastAPI, React, PostgreSQL
+
+In private beta. [Join the waitlist](https://flowgamma.in) or [read how it works](https://github.com/iayusshh/flowgamma-public).
+
+<br clear="all">
+
+<a href="https://openinvestor.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/openinvestor-night.svg"><img src="assets/openinvestor-day.svg" alt="The OpenInvestor building, a columned hall with an anchor above its sign" width="380" align="right"></picture></a>
+
+### [OpenInvestor](https://openinvestor.in)
+
+- [**Anchor**](https://anchor.openinvestor.in) follows an Indian IPO from filing to listing and links its figures back to the prospectus.
+- [**Alpha**](https://openinvestor.in/alpha) shows what mutual funds hold and how that changes.
+- [**QoQ**](https://openinvestor.in/qoq) screens NIFTY 100 companies on their reported results.
+- [**openChart**](https://openinvestor.in/openchart) charts NSE stocks and indices.
+
+Next.js, TypeScript, PostgreSQL, Docker
+
+<br clear="all">
+
+**Earlier:** [Sellar](https://github.com/iayusshh/sellar), where creators sell digital products and get paid through Cashfree, with a wallet ledger behind every payout.
+
+**Also:** Algoz Research, my backtesting and execution engines for Indian equities, F&O, US stocks and crypto perpetuals.
+
+## Change the weather
+
+The city at the top grows with my GitHub activity and is redrawn every night. Most of the work behind it is in private repos.
+
+Pick some weather and press **Create** on the issue that opens. The skyline changes for everyone a minute or two later.
+
+<!-- weather:start -->
+<a href="https://github.com/iayusshh/iayusshh/issues/new?title=weather%3A%20clear&body=Just%20press%20Create.%20The%20city%20updates%20itself%20in%20a%20minute%20or%20two."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/weather-clear-night.svg"><img src="assets/weather-clear-day.svg" alt="Change the weather to clear" height="44"></picture></a> <a href="https://github.com/iayusshh/iayusshh/issues/new?title=weather%3A%20rain&body=Just%20press%20Create.%20The%20city%20updates%20itself%20in%20a%20minute%20or%20two."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/weather-rain-night.svg"><img src="assets/weather-rain-day.svg" alt="Change the weather to rain" height="44"></picture></a> <a href="https://github.com/iayusshh/iayusshh/issues/new?title=weather%3A%20snow&body=Just%20press%20Create.%20The%20city%20updates%20itself%20in%20a%20minute%20or%20two."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/weather-snow-night.svg"><img src="assets/weather-snow-day.svg" alt="Change the weather to snow" height="44"></picture></a> <a href="https://github.com/iayusshh/iayusshh/issues/new?title=weather%3A%20storm&body=Just%20press%20Create.%20The%20city%20updates%20itself%20in%20a%20minute%20or%20two."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/weather-storm-night.svg"><img src="assets/weather-storm-day.svg" alt="Change the weather to storm" height="44"></picture></a>
+<!-- weather:end -->
+
+## Guestbook
+
+<!-- guests:start -->
+No one has signed yet. You could be first.
+<!-- guests:end -->
+
+<!-- sign:start -->
+<a href="https://github.com/iayusshh/iayusshh/issues/new?title=guestbook%3A%20sign&body=Just%20press%20Create.%20The%20city%20updates%20itself%20in%20a%20minute%20or%20two."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/guestbook-night.svg"><img src="assets/guestbook-day.svg" alt="Sign the guestbook" height="44"></picture></a>
+<!-- sign:end -->

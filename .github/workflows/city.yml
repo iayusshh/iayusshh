@@ -1,0 +1,46 @@
+name: city
+
+on:
+  schedule:
+    - cron: '47 18 * * *' # 00:17 IST
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# GitHub keeps one waiting run and drops the rest. That is safe here because every
+# run handles all open visitor issues, not only the one that started it.
+concurrency: city
+
+jobs:
+  redraw:
+    if: >-
+      github.event_name != 'issues' ||
+      startsWith(github.event.issue.title, 'weather:') ||
+      startsWith(github.event.issue.title, 'guestbook:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: node --test scripts/profile.test.mjs
+      - name: Redraw the city
+        run: HANDLED="$RUNNER_TEMP/handled.tsv" node scripts/profile.mjs
+      - name: Publish
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets data
+          git diff --cached --quiet && exit 0
+          git commit -m 'Redraw the city'
+          git pull --rebase
+          git push
+      - name: Answer visitors
+        run: |
+          while IFS=$'\t' read -r number reply; do
+            gh issue close "$number" --comment "$reply" < /dev/null
+          done < "$RUNNER_TEMP/handled.tsv"
