@@ -27,6 +27,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main # A run that waited its turn must not start from the commit it was queued on.
       - run: node --test scripts/profile.test.mjs
       - name: Redraw the city
         run: HANDLED="$RUNNER_TEMP/handled.tsv" node scripts/profile.mjs
