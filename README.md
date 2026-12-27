@@ -1,9 +1,9 @@
 <!-- city:start -->
-<a href="https://ayushh.runs-on.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-snow-night.svg"><img src="assets/skyline-snow-day.svg" alt="Ayush Anand. Trading tools, web apps and automation. A pixel city drawn from 4,454 GitHub contributions in the last year." width="100%"></picture></a>
+<a href="https://ayushh.runs-on.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-snow-night.svg"><img src="assets/skyline-snow-day.svg" alt="Ayush Anand. Trading tools, web apps and automation. A pixel city drawn from 4,456 GitHub contributions in the last year." width="100%"></picture></a>
 <!-- city:end -->
 
 <!-- caption:start -->
-4,454 contributions in the last year. One building per week, one lit window per active day.
+4,456 contributions in the last year. One building per week, one lit window per active day.
 <!-- caption:end -->
 
 I'm a full-stack developer building trading and research tools for Indian markets. I founded [OpenInvestor](https://openinvestor.in) to make company and fund filings easier to use.
